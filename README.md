@@ -69,3 +69,4 @@ Yes. Each instance keeps its own snapshots and sequencer state, so you can layer
 Native Instruments Rounds is a product of Native Instruments. Windows is a trademark of Microsoft Corporation. All other product names are acknowledged as trademarks of their respective owners.
 
 <!-- m:0e05e8a556 -->
+
